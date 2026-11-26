@@ -2,7 +2,7 @@
 
 int main(){
       int count = 0;
-int arr[5] = { 5,4,3,4,5};
+int arr[5] = { 0,9,6,9,0};
 for(int i = 0;i<5;i++ ){
 if(arr[i]==arr[4-i]) { 
   

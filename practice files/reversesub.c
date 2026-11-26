@@ -17,4 +17,4 @@ a =rev-num1;
 printf("%d\n",a);
 
     return 0;
-}
+}  
